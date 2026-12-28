@@ -63,7 +63,10 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths-webpack-plugin": "^4.2.0",
     "tslib": "^2.9.1",
+<<<<<<< HEAD
     "tsx": "^4.23.16",
+=======
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
     "type-fest": "^5.10.0",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.77.0",
