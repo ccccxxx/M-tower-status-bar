@@ -42,7 +42,7 @@
     "html-loader": "^5.1.0",
     "html-webpack-inline-svg-plugin": "^2.3.0",
     "html-webpack-plugin": "^5.6.8",
-    "javascript-obfuscator": "^5.12.3",
+    "javascript-obfuscator": "^5.12.4",
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.35",
     "postcss-cli": "^11.0.1",
